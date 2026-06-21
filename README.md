@@ -6,4 +6,4 @@ Computational materials science, quantitative analysis, and data-driven engineer
 
 ---
 
-vedanggotmare@gmail.com · [LinkedIn](https://www.linkedin.com/in/vedang-gotmare)
+vedanggotmare@gmail.com · [LinkedIn](https://www.linkedin.com/in/vedang-gotmare-899929272/)
