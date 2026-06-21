@@ -2,7 +2,7 @@
 
 B.Tech · Metallurgical & Materials Engineering · VNIT Nagpur
 
-Computational materials science, quantitative finance, and data-driven engineering. Research at IIT Bombay and Caltech; industry at Bajaj Auto.
+Computational materials science, quantitative analysis, and data-driven engineering. Molecular dynamics research at IIT Bombay and Astronomical data analysis at Caltech; industry at Bajaj Auto.
 
 ---
 
